@@ -389,6 +389,7 @@ Aug 2018 - May 2019
   <li><a href="https://www.eg.org/wp/eg-events/eurographics-annual-conference/"><autocolor>Annual Conference of the European Association for Computer Graphics (Eurographics), 2027</autocolor></a></li>
   <li><a href="https://ijcai.org/"><autocolor>International Joint Conference on Artificial Intelligence (IJCAI), 2027</autocolor></a></li>
   <li><a href="https://aaai.org/conference/aaai/"><autocolor>AAAI Conference on Artificial Intelligence (AAAI), 2027</autocolor></a></li>
+  <li><a href="https://www.icpr2027.com/"><autocolor>International Conference on Pattern Recognition (ICPR), 2027</autocolor></a></li>
   <li><a href="https://virtual.aistats.org/"><autocolor>Annual Conference on Artificial Intelligence and Statistics (AISTATS), 2026-2027</autocolor></a></li>
   <li><a href="https://iclr.cc/Conferences/2025/ProgramCommittee"><autocolor>International Conference on Learning Representations (ICLR), 2025-2027</autocolor></a></li>
   <li><a href="https://cvpr.thecvf.com"><autocolor> Conference on Computer Vision and Pattern Recognition (CVPR), 2026-2027</autocolor></a></li>
