@@ -110,7 +110,7 @@ Yuhyeon Hwang, <strong>Daniel Sungho Jung</strong>, YongHyeok Seo, Mingi Jung, C
 <img src="https://dqj5182.github.io/assets/img/hoil_profile.png" alt="TC_CLIP_framework" style="width: auto; height: 180px; display: block; margin: 0;">
 <strong>Learning Human-Object Interaction for 3D Human Pose Estimation from LiDAR Point Clouds</strong>
 <br>
-<strong>Daniel Sungho Jung</strong>, Dohee Cho, Kyoung Mu Lee
+<strong>Daniel Sungho Jung*</strong>, Dohee Cho*, Kyoung Mu Lee
 <br>
 <strong>arXiv, 2026</strong>
 <br>
