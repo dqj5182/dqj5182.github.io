@@ -53,6 +53,7 @@ Dohee Cho*, <strong>Daniel Sungho Jung*</strong>, Kyoung Mu Lee
 <br>
 <strong>arXiv, 2026</strong>
 <br>
+<a href="https://temper-release.github.io/">project page</a> /
 <a href="https://arxiv.org/pdf/2612.10279">paper</a> /
 <a href="https://arxiv.org/abs/2612.10279">arxiv</a>
 </p>
