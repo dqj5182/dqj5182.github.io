@@ -23,6 +23,7 @@ Before joining [SNU](https://www.snu.ac.kr/index.html), I finished my undegradua
 <h2>News</h2>
 
 <ul>
+<li><strong>[Dec 2026]</strong> One paper about 3D human pose estimation from Radar is presented at <a href="https://arxiv.org/">arXiv 2026</a>.</li>
 <li><strong>[Nov 2026]</strong> One paper about dense head contact is presented at <a href="https://arxiv.org/">arXiv 2026</a>.</li>
 <li><strong>[Oct 2026]</strong> One paper about 4D human-object interaction is presented at <a href="https://arxiv.org/">arXiv 2026</a>.</li>
 <li><strong>[Sep 2026]</strong> One paper about humanoid loco-manipulation is presented at <a href="https://arxiv.org/">arXiv 2026</a>.</li>
@@ -44,6 +45,18 @@ Before joining [SNU](https://www.snu.ac.kr/index.html), I finished my undegradua
 
 
 <h2>Publications</h2>
+<p>
+<img src="https://dqj5182.github.io/assets/img/temper_profile.png" alt="TC_CLIP_framework" style="width: auto; height: 180px; display: block; margin: 0;">
+<strong>Temporally Enhanced Global 3D Human Pose Estimation from Radar Point Clouds</strong>
+<br>
+Dohee Cho*, <strong>Daniel Sungho Jung*</strong>, Kyoung Mu Lee
+<br>
+<strong>arXiv, 2026</strong>
+<br>
+<a href="https://arxiv.org/pdf/2612.10279">paper</a> /
+<a href="https://arxiv.org/abs/2612.10279">arxiv</a>
+</p>
+
 <p>
 <img src="https://dqj5182.github.io/assets/img/heco_profile.png" alt="TC_CLIP_framework" style="width: auto; height: 180px; display: block; margin: 0;">
 <strong>Learning Dense Head-Object Contact Estimation with Synthetic Data</strong>
