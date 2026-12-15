@@ -49,7 +49,7 @@ Before joining [SNU](https://www.snu.ac.kr/index.html), I finished my undegradua
 <img src="https://dqj5182.github.io/assets/img/temper_profile.png" alt="TC_CLIP_framework" style="width: auto; height: 180px; display: block; margin: 0;">
 <strong>Temporally Enhanced Global 3D Human Pose Estimation from Radar Point Clouds</strong>
 <br>
-Dohee Cho*, <strong>Daniel Sungho Jung*</strong>, Kyoung Mu Lee
+Dohee Cho*, <strong>Daniel Sungho Jung*</strong>, Kyoung Mu Lee (* equal contribution)
 <br>
 <strong>arXiv, 2026</strong>
 <br>
@@ -124,7 +124,7 @@ Yuhyeon Hwang, <strong>Daniel Sungho Jung</strong>, YongHyeok Seo, Mingi Jung, C
 <img src="https://dqj5182.github.io/assets/img/hoil_profile.png" alt="TC_CLIP_framework" style="width: auto; height: 180px; display: block; margin: 0;">
 <strong>Learning Human-Object Interaction for 3D Human Pose Estimation from LiDAR Point Clouds</strong>
 <br>
-<strong>Daniel Sungho Jung*</strong>, Dohee Cho*, Kyoung Mu Lee
+<strong>Daniel Sungho Jung*</strong>, Dohee Cho*, Kyoung Mu Lee (* equal contribution)
 <br>
 <strong>arXiv, 2026</strong>
 <br>
