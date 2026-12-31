@@ -55,8 +55,8 @@ Before joining [SNU](https://www.snu.ac.kr/index.html), I finished my undegradua
 <strong>arXiv, 2026</strong>
 <br>
 <a href="https://bytehand-release.github.io/">project page</a> /
-<a href="https://arxiv.org/pdf/2612.10279">paper</a> /
-<a href="https://arxiv.org/abs/2612.10279">arxiv</a> /
+<a href="https://arxiv.org/pdf/2612.47693">paper</a> /
+<a href="https://arxiv.org/abs/2612.47693">arxiv</a> /
 <a href="https://github.com/dqj5182/BYTEHAND_RELEASE">code</a>
 </p>
 
