@@ -23,7 +23,7 @@ Before joining [SNU](https://www.snu.ac.kr/index.html), I finished my undegradua
 <h2>News</h2>
 
 <ul>
-<li><strong>[Dec 2026]</strong> One paper about 2D hand pose estimation via code as model is presented at <a href="https://arxiv.org/">arXiv 2026</a>.</li>
+<li><strong>[Dec 2026]</strong> One paper about 2D hand pose estimation is presented at <a href="https://arxiv.org/">arXiv 2026</a>.</li>
 <li><strong>[Dec 2026]</strong> One paper about 3D human pose estimation from Radar is presented at <a href="https://arxiv.org/">arXiv 2026</a>.</li>
 <li><strong>[Nov 2026]</strong> One paper about dense head contact is presented at <a href="https://arxiv.org/">arXiv 2026</a>.</li>
 <li><strong>[Oct 2026]</strong> One paper about 4D human-object interaction is presented at <a href="https://arxiv.org/">arXiv 2026</a>.</li>
